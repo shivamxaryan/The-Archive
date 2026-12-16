@@ -1,7 +1,23 @@
 import { CopyEmail } from "@/components/CopyEmail";
 import { Hero } from "@/components/Hero";
 import { ProjectList } from "@/components/ProjectList";
-import { experience, site, smallerBuilds, tools } from "@/content";
+import { education, experience, site, smallerBuilds, tools, type Experience } from "@/content";
+
+function Timeline({ items }: { items: Experience[] }) {
+  return (
+    <div>
+      {items.map((item) => (
+        <div className="row" key={item.period + item.title}>
+          <span>{item.period}</span>
+          <div>
+            <p>{item.title}</p>
+            {item.detail && <p className="detail">{item.detail}</p>}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
 
 export default function Home() {
   return (
@@ -45,17 +61,14 @@ export default function Home() {
         {experience.length > 0 && (
           <section id="experience">
             <h2>Experience</h2>
-            <div>
-              {experience.map((item) => (
-                <div className="row" key={item.period + item.title}>
-                  <span>{item.period}</span>
-                  <div>
-                    <p>{item.title}</p>
-                    {item.detail && <p className="detail">{item.detail}</p>}
-                  </div>
-                </div>
-              ))}
-            </div>
+            <Timeline items={experience} />
+          </section>
+        )}
+
+        {education.length > 0 && (
+          <section id="education">
+            <h2>Education</h2>
+            <Timeline items={education} />
           </section>
         )}
 

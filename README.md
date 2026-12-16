@@ -13,7 +13,7 @@ Then open http://localhost:3000. `npm run build` makes the production build.
 
 ## Change the content
 
-All text, projects, experience, tools and links are in `src/content.ts`.
+All text, projects, experience, education, tools and links are in `src/content.ts`.
 
 - **Add a project:** add an entry to `projects`. Its diagram is drawn from `nodes`, placed on a 3 by 3 grid, and `edges`.
 - **Add experience:** fill in `experience`. The section and its nav link appear once it has an entry.

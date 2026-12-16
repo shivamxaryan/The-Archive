@@ -26,9 +26,9 @@ export const site = {
   fullName: "Shivam Aryan",
   headline: "Build what you wish existed.",
   intro:
-    "I’m Shivam Aryan, a software developer in India. I write backends in Java and Spring Boot, and apps in React and React Native.",
+    "I’m Shivam Aryan, a software engineer at EzeeTask in India. I write backends in Java and Spring Boot, and apps in React and React Native.",
   description:
-    "Shivam Aryan is a software developer in India who builds backends in Java and Spring Boot, and apps in React and React Native.",
+    "Shivam Aryan is a software engineer in India who builds backends in Java and Spring Boot, and apps in React and React Native.",
   github,
   linkedin: "https://www.linkedin.com/in/shivamaryan21/",
   /** Leave empty to point people to LinkedIn instead. */
@@ -116,11 +116,42 @@ export const smallerBuilds = [
  * Newest first. The section and its nav link stay hidden while this is empty.
  * Example: { period: "2024 to now", title: "Role, Company", detail: "What you shipped." }
  */
-export const experience: Experience[] = [];
+export const experience: Experience[] = [
+  {
+    period: "Apr 2026 to now",
+    title: "Software Engineer, EzeeTask",
+    detail: "Working across the front end and back end, on both the website and the mobile app.",
+  },
+  {
+    period: "Sep 2024 to Mar 2026",
+    title: "Associate Software Engineer, Bitxia Tech",
+    detail:
+      "Developed a real-time bidding app: Spring Boot microservices pass events through Kafka, and WebSockets push live auction updates to a React front end. Also built an access management platform on Keycloak, giving several apps single sign-on, roles and user management.",
+  },
+  {
+    period: "Mar 2024 to Aug 2024",
+    title: "Software Engineer Intern, Bitxia Tech",
+    detail:
+      "Worked on a marketplace where farmers sell produce, retail and wholesale, and a companion app for brokers and bulk buyers. Built the catalogue, cart, orders and payment flow in React, with Spring Boot APIs, PostgreSQL and a Redis cache for product listings.",
+  },
+  {
+    period: "Sep 2023 to Dec 2023",
+    title: "Teaching Assistant, Coding Ninjas",
+    detail: "Helped more than 100 students learn full-stack development, through doubt sessions and assignment reviews.",
+  },
+];
+
+export const education: Experience[] = [
+  {
+    period: "Aug 2020 to Jun 2024",
+    title: "B.Tech in Computer Science and Engineering",
+    detail: "Lovely Professional University, Punjab",
+  },
+];
 
 export const tools = [
-  { group: "Languages", items: ["Java", "JavaScript"] },
-  { group: "Backend", items: ["Spring Boot", "Spring Security", "Node.js", "Express"] },
+  { group: "Languages", items: ["Java", "JavaScript", "TypeScript", "SQL"] },
+  { group: "Backend", items: ["Spring Boot", "Spring Security", "Keycloak", "WebSockets", "Node.js", "Express"] },
   { group: "Apps", items: ["React", "React Native", "Expo", "Redux Toolkit", "Tailwind CSS"] },
-  { group: "Data", items: ["PostgreSQL", "MongoDB", "Firebase"] },
+  { group: "Data", items: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Kafka", "Firebase"] },
 ];

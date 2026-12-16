@@ -5,7 +5,7 @@ import "./globals.css";
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist" });
 
-const title = `${site.fullName}, software developer`;
+const title = `${site.fullName}, software engineer`;
 
 export const metadata: Metadata = {
   title,

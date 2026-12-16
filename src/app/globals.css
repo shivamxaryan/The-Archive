@@ -117,8 +117,8 @@ figure { margin: 0; padding: 14px; border-radius: 10px; background: var(--panel)
 .smaller { margin: 24px 0 0; color: var(--mute); }
 .smaller a { color: var(--ink); }
 
-/* Experience and tools */
-.row { display: grid; grid-template-columns: minmax(0, 150px) minmax(0, 1fr); gap: 2px 24px; padding-block: 18px; border-bottom: 1px solid var(--line); }
+/* Experience, education and tools */
+.row { display: grid; grid-template-columns: minmax(0, 190px) minmax(0, 1fr); gap: 2px 24px; padding-block: 18px; border-bottom: 1px solid var(--line); }
 .row:first-child { padding-top: 0; }
 .row:last-child { border: 0; }
 .row p { margin: 0; }
