@@ -1,4 +1,4 @@
-# Shivam Aryan's portfolio
+# Portfolio
 
 A one-page portfolio with a particle homepage. Built with Next.js, TypeScript and three.js.
 
