@@ -1,27 +1,51 @@
 # Portfolio
 
-A one-page portfolio with a particle homepage. Built with Next.js, TypeScript and three.js.
+A personal, one-page portfolio featuring an interactive particle-based hero section, project showcases, and a minimal, modern design.
 
-## Run it
+Built with **Next.js, TypeScript, and Three.js**.
 
-```sh
+## Getting Started
+
+Clone the repository, install dependencies, and start the development server:
+
+```bash
 npm install
 npm run dev
 ```
 
-Then open http://localhost:3000. `npm run build` makes the production build.
+Open [http://localhost:3000](http://localhost:3000) to view the portfolio.
 
-## Change the content
+To create a production build:
 
-All text, projects, experience, education, tools and links are in `src/content.ts`.
+```bash
+npm run build
+```
 
-- **Add a project:** add an entry to `projects`. Its diagram is drawn from `nodes`, placed on a 3 by 3 grid, and `edges`.
-- **Add experience:** fill in `experience`. The section and its nav link appear once it has an entry.
-- **Show an email:** set `site.email`. Until then, the contact section points to LinkedIn.
+## Customizing Content
 
-## Where things are
+All portfolio content is centralized in `src/content.ts`, making it easy to update without modifying the UI components.
 
-- `src/components/particles.ts`: the planet, galaxy and code shapes, and how they move
-- `src/components/Hero.tsx`: loads the particles after the text is on screen
-- `src/components/Diagram.tsx`: project diagrams
-- `src/app/globals.css`: colours and layout
+You can customize:
+
+- **Projects:** Add entries to `projects`. Each project includes a diagram generated from its `nodes` and `edges`, arranged on a 3 × 3 grid.
+- **Experience:** Add entries to `experience`. The experience section and its navigation link appear automatically when content is available.
+- **Education & Tools:** Update your educational background and technical skills.
+- **Contact & Links:** Configure your email, LinkedIn, and other social or professional links through `site`.
+
+If no email is configured, the contact section falls back to your LinkedIn profile.
+
+## Project Structure
+
+| File | Description |
+|---|---|
+| `src/content.ts` | Centralized portfolio content and configuration |
+| `src/components/particles.ts` | Three.js particle system, including planet, galaxy, and code-inspired shapes |
+| `src/components/Hero.tsx` | Hero section and lazy loading of the particle animation |
+| `src/components/Diagram.tsx` | Visual diagrams for project showcases |
+| `src/app/globals.css` | Global styles, colors, typography, and layout |
+
+## Tech Stack
+
+- **Next.js** – React framework
+- **TypeScript** – Type-safe development
+- **Three.js** – Interactive 3D particle animations
